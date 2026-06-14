@@ -1,0 +1,8 @@
+node_modules
+.plasmo
+build
+.cache
+*.tsbuildinfo
+.env
+.env.*
+!.env.example

@@ -1,0 +1,34 @@
+{
+  "name": "marginalia",
+  "displayName": "Marginalia — Highlight & Note Anything",
+  "version": "0.1.0",
+  "description": "Highlight text on any webpage, jot a note in the margin, and find it again later.",
+  "scripts": {
+    "dev": "plasmo dev",
+    "build": "plasmo build",
+    "package": "plasmo package"
+  },
+  "dependencies": {
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  },
+  "devDependencies": {
+    "@types/chrome": "0.0.258",
+    "@types/node": "20.11.5",
+    "@types/react": "18.2.48",
+    "@types/react-dom": "18.2.18",
+    "plasmo": "^0.90.5",
+    "typescript": "5.3.3"
+  },
+  "manifest": {
+    "host_permissions": [
+      "<all_urls>"
+    ],
+    "permissions": [
+      "storage",
+      "tabs",
+      "activeTab",
+      "action"
+    ]
+  }
+}
